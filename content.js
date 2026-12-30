@@ -91,3 +91,12 @@ const FACILITIES=[['Electrochemical testing',[['Battery test system','f0'],['RRD
  ['Synthesis and electrode making',[['Glove box','f1'],['High pressure reactor','f2'],['Tube furnace','f3'],['Box furnace','f14'],['Vacuum oven','f15'],['Coater','f12'],['Roll press',''],['Thinky mixer','f17'],['Ball mill','f18'],['시약장','f19']]]];
 const JOIN='We are always seeking highly motivated undergraduate and graduate students in next-generation energy materials including alkali-ion batteries, re/upcycling of spent batteries, water splitting, and so on.';
 const ADDR=['4726, Seodong-daero, Daedeok-myeon, Anseong-si, 17546, Republic of Korea','경기도 안성시 대덕면 서동대로 4726 (우편번호 17546)','중앙대학교 안성캠퍼스 609관 1239호'];
+// Members Only 창의 [이름, 구글시트 주소]. 줄을 더하거나 지우면 됩니다. 열람 권한은 구글시트 공유 설정에서 정합니다.
+const MEMBER_LINKS=[
+ ['김성관','https://docs.google.com/spreadsheets/d/1fxfAeAJWqOOE5sy_LKJUP5LVVZKgtuvW-7P_ogtCBBM/edit'],
+ ['김혜은','https://docs.google.com/spreadsheets/d/1f2g8QRSSsl1Yq4-RKQHzRkzQ9C-nGrLi09OCs6FviIs/edit'],
+ ['김도연','https://docs.google.com/spreadsheets/d/1wCfRgM1cPk0autngCA7umZbzry4eWK3sTZW_OoqH298/edit'],
+ ['김성윤','https://docs.google.com/spreadsheets/d/1OX6WfbLao3KNmSRfaqzckBHn1a9DOWp3z5etEFlxV18/edit'],
+ ['유우현','https://docs.google.com/spreadsheets/d/1419eqMkjMioKURvSNT0vULKy4SzBgs-WM-qTgEPEaSg/edit'],
+ ['조현준','https://docs.google.com/spreadsheets/d/17nBb4-GM-Pl_bzYsSQi3nVfHIUuBD79EKoo_najZiyk/edit'],
+ ['관리자','https://docs.google.com/spreadsheets/d/16LHU-4zYmubqaCApCHfcE5wx3nWEgD0nY0UDu_Utzls/edit']];

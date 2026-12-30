@@ -11,6 +11,15 @@ const D=$('#reader');
 $('#nav').innerHTML=NAV.map(([h,n])=>`<a href="#${h}">${n}</a>`).join('');
 $('#menu').onclick=()=>{$('#menu').ariaExpanded=$('#nav').classList.toggle('open')};
 
+/* Members Only: links come from MEMBER_LINKS in content.js; access is controlled by Google sharing */
+if(typeof MEMBER_LINKS!='undefined'&&$('#mo')){const M=$('#mo'),b=$('#mo-open');
+$('#nav').insertAdjacentHTML('beforeend',`<button class="mo" aria-haspopup="dialog">${b.innerHTML}Members Only</button>`);
+$('#mo-list').innerHTML=MEMBER_LINKS.map(([n,u])=>`<a class="btn" href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(n)}</a>`).join('');
+$$('.mo').forEach(x=>x.onclick=()=>{$('#nav').classList.remove('open');$('#menu').ariaExpanded=false;M.showModal()});
+$('#mo-shut').onclick=()=>M.close();
+M.addEventListener('click',e=>{if(e.target!=M)return;const r=M.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)M.close()});
+M.addEventListener('keydown',e=>e.stopPropagation())}
+
 /* storage ring: electrons circulate, photons run down the chosen beamline */
 let cur=0,moving=!calm,auto=!calm;
 {const sc=$('#scene'),c=$('#beam'),g=c.getContext('2d'),R=RING.ring,N=R.length;let w=0,h=0,t0=0,ph=0;

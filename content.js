@@ -47,7 +47,7 @@ const cau='https://news.cau.ac.kr/cms/FR_CON/BoardView.do?MENU_ID=10&CONTENTS_NO
 const NEWS=[
  ['deans-award','2026.12.03 – 04','우현 학장상 수상','우현 학장상 수상','n0'],
  ['defense-ziyi-hyeeun','2026.11.26','Ziyi, 혜은 디펜스','Ziyi, 혜은 디펜스','n1'],
- ['moseulpo','2026.11.19','모슬포 방어 축제','모슬포 방어 축제','n2'],
+ ['moseulpo','2026.11.19','모슬포 방어 축제','모슬포 방어 축제','n27'],
  ['kecs-fall-2026','2026.11.18','추계 전기화학회','추계 전기화학회','n3'],
  ['faculty-award','2026','2025년 공과대학 우수교원 표창장 수여','공과대학 우수교원 표창','n4',cau+'P_TAB_NO=&TAB_NO=&BBS_SEQ=9787'],
  ['best-paper-hyeeun','2026','논문 최우수상 수상 (김혜은 학생)','논문 최우수상 (김혜은)','n5'],

@@ -76,7 +76,7 @@ const RECENT=[
  // 교신 논문. 앞쪽은 IF가 높은 저널, 저널군 안에서는 최신순. cr = 그림 출처
  {t:/^Boron-Doped Carbon/,img:'q0',cr:'Wiley-VCH',doi:'10.1002/adfm.78161',s:'A boron-doped carbon shell keeps nickel free of sulfur poisoning during low-energy hydrogen production.'},
  {t:/^Interfacial water enrichment/,img:'q1',cr:'Elsevier',doi:'10.1016/j.apcatb.2026.127423',s:'Vanadium in Ni5P4 gathers water at the interface, speeding hydrogen evolution and hydrazine oxidation.'},
- {t:/^Room-temperature CoxB/,img:'p0',cr:'Elsevier',doi:'10.1016/j.cej.2026.180257',s:'A CoxB/CoyO heterostructure coating for MnO2 cathodes, made at room temperature.'},
+ {t:/^Room-temperature CoxB/,img:'q12',cr:'Elsevier',doi:'10.1016/j.cej.2026.180257',s:'A CoxB/CoyO heterostructure coating for MnO2 cathodes, made at room temperature.'},
  {t:/^Breaking Linear/,img:'q3',cr:'The Royal Society of Chemistry',doi:'10.1039/d5ee05273d',s:'Sulfate groups anchored on RuO2 open a faster path for oxygen evolution in acid.'},
  {t:/^Phosphate Anion/,img:'q6',cr:'Wiley-VCH',doi:'10.1002/adfm.202531507',s:'Phosphate on a Ru-Ni phosphide supplies protons for hydrogen evolution in alkaline media.'},
  {t:/^Lattice-Confined Ru/,img:'q4',cr:'Wiley-VCH',doi:'10.1002/aenm.202504762',s:'Ru clusters held in the SnO2 lattice drive hydrogen evolution and hydrazine oxidation.'},
